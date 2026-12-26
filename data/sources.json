@@ -1,0 +1,2303 @@
+{
+"generated": "2026-12-26",
+"note": "عدد سجلات الرسائل لكل دومين في ماستر الفهرست",
+"total": 520892,
+"domains": [
+{
+"domain": "research.asu.edu.eg",
+"records": 61671
+},
+{
+"domain": "scholarworks.aub.edu.lb",
+"records": 34306
+},
+{
+"domain": "depot.univ-msila.dz",
+"records": 31157
+},
+{
+"domain": "dspace.univ-tlemcen.dz",
+"records": 30520
+},
+{
+"domain": "dspace.ummto.dz",
+"records": 28367
+},
+{
+"domain": "univ-bejaia.dz",
+"records": 20735
+},
+{
+"domain": "repository.sustech.edu",
+"records": 15321
+},
+{
+"domain": "repository.najah.edu",
+"records": 14862
+},
+{
+"domain": "dspace.univ-tiaret.dz",
+"records": 14813
+},
+{
+"domain": "archives.univ-biskra.dz",
+"records": 14288
+},
+{
+"domain": "di.univ-blida.dz",
+"records": 14103
+},
+{
+"domain": "toubkal.imist.ma",
+"records": 14017
+},
+{
+"domain": "thesis.mandumah.com",
+"records": 13964
+},
+{
+"domain": "dspace.lagh-univ.dz",
+"records": 11913
+},
+{
+"domain": "repository.enp.edu.dz",
+"records": 8693
+},
+{
+"domain": "dspace.univ-boumerdes.dz",
+"records": 8346
+},
+{
+"domain": "dspace.alquds.edu",
+"records": 7871
+},
+{
+"domain": "dspace.univ-ghardaia.dz",
+"records": 7235
+},
+{
+"domain": "dspace.univ-bba.dz",
+"records": 6851
+},
+{
+"domain": "cdnx.uobabylon.edu.iq",
+"records": 6675
+},
+{
+"domain": "eprints.kfupm.edu.sa",
+"records": 6162
+},
+{
+"domain": "e-biblio.univ-mosta.dz",
+"records": 5847
+},
+{
+"domain": "fll.law.cu.edu.eg",
+"records": 5530
+},
+{
+"domain": "scholarworks.uaeu.ac.ae",
+"records": 5177
+},
+{
+"domain": "biblio.univ-oran1.dz",
+"records": 5124
+},
+{
+"domain": "dspace.univ-batna.dz",
+"records": 4919
+},
+{
+"domain": "archives.univ-eloued.dz",
+"records": 4883
+},
+{
+"domain": "abhatoo.net.ma",
+"records": 4653
+},
+{
+"domain": "repo.uodiyala.edu.iq",
+"records": 4641
+},
+{
+"domain": "dspace.univ-ouargla.dz",
+"records": 4481
+},
+{
+"domain": "dspace.univ-temouchent.edu.dz",
+"records": 4327
+},
+{
+"domain": "repository.univ-setif.dz",
+"records": 4052
+},
+{
+"domain": "dspace.univ-annaba.dz",
+"records": 3917
+},
+{
+"domain": "dspace.univ-bouira.dz",
+"records": 3893
+},
+{
+"domain": "qspace.qu.edu.qa",
+"records": 3604
+},
+{
+"domain": "depot.umc.edu.dz",
+"records": 3557
+},
+{
+"domain": "dspace.univ-setif.dz",
+"records": 3487
+},
+{
+"domain": "fount.aucegypt.edu",
+"records": 3484
+},
+{
+"domain": "meu.edu.jo",
+"records": 3133
+},
+{
+"domain": "repository.kaust.edu.sa",
+"records": 3042
+},
+{
+"domain": "repository.univ-djelfa.dz",
+"records": 3029
+},
+{
+"domain": "apidspace.univ-oran1.dz",
+"records": 2792
+},
+{
+"domain": "dspace.univ-sba.dz",
+"records": 2554
+},
+{
+"domain": "zenodo.org",
+"records": 2442
+},
+{
+"domain": "openknowledge.fao.org",
+"records": 2268
+},
+{
+"domain": "repository.limu.edu.ly",
+"records": 2098
+},
+{
+"domain": "repository.damascusuniversity.edu.sy",
+"records": 2040
+},
+{
+"domain": "dspace.univ-blida2.dz",
+"records": 1942
+},
+{
+"domain": "dspace.univ-chlef.dz",
+"records": 1879
+},
+{
+"domain": "bspace.buid.ac.ae",
+"records": 1804
+},
+{
+"domain": "repository.aaup.edu",
+"records": 1788
+},
+{
+"domain": "dspace.usthb.dz",
+"records": 1697
+},
+{
+"domain": "repository.bau.edu.lb",
+"records": 1677
+},
+{
+"domain": "dspace.univ-guelma.dz",
+"records": 1648
+},
+{
+"domain": "dspace.univ-constantine3.dz",
+"records": 1644
+},
+{
+"domain": "dspace.univ-batna2.dz",
+"records": 1635
+},
+{
+"domain": "scholar.uob.edu.bh",
+"records": 1541
+},
+{
+"domain": "dspace.iua.edu.sd",
+"records": 1416
+},
+{
+"domain": "dspace.univ-setif2.dz",
+"records": 1401
+},
+{
+"domain": "dspa.ul.edu.lb",
+"records": 1357
+},
+{
+"domain": "repository.aus.edu",
+"records": 1271
+},
+{
+"domain": "etheses.uin-malang.ac.id",
+"records": 1208
+},
+{
+"domain": "era.ed.ac.uk",
+"records": 1122
+},
+{
+"domain": "repository.uob.edu.ly",
+"records": 1020
+},
+{
+"domain": "qataru.dspace7.openrepository.com",
+"records": 956
+},
+{
+"domain": "pua.edu.eg",
+"records": 881
+},
+{
+"domain": "biblio.univ-alger.dz",
+"records": 848
+},
+{
+"domain": "fada.birzeit.edu",
+"records": 848
+},
+{
+"domain": "iris.univr.it",
+"records": 822
+},
+{
+"domain": "repository.neelain.edu.sd",
+"records": 762
+},
+{
+"domain": "osol.qou.edu",
+"records": 749
+},
+{
+"domain": "dspace.univ-adrar.edu.dz",
+"records": 711
+},
+{
+"domain": "archives.umc.edu.dz",
+"records": 698
+},
+{
+"domain": "wrap.warwick.ac.uk",
+"records": 697
+},
+{
+"domain": "dspace.univ-mascara.dz",
+"records": 673
+},
+{
+"domain": "cdim.fmp-usmba.ac.ma",
+"records": 618
+},
+{
+"domain": "flore.unifi.it",
+"records": 536
+},
+{
+"domain": "iqdr.iq",
+"records": 535
+},
+{
+"domain": "dspace.auk.edu.kw",
+"records": 521
+},
+{
+"domain": "repository-api.muscatuniversity.edu.om",
+"records": 520
+},
+{
+"domain": "library.shu.edu.iq",
+"records": 475
+},
+{
+"domain": "dspace.ens-kouba.dz",
+"records": 473
+},
+{
+"domain": "search.shamaa.org",
+"records": 425
+},
+{
+"domain": "phd.lib.uni-corvinus.hu",
+"records": 407
+},
+{
+"domain": "thesis.univ-biskra.dz",
+"records": 397
+},
+{
+"domain": "dspace.asmarya.edu.ly",
+"records": 394
+},
+{
+"domain": "openresearch-repository.anu.edu.au",
+"records": 373
+},
+{
+"domain": "repository.effatuniversity.edu.sa",
+"records": 363
+},
+{
+"domain": "digilib.uinsby.ac.id",
+"records": 358
+},
+{
+"domain": "dspace.zu.edu.ly",
+"records": 352
+},
+{
+"domain": "etd.adm.unipi.it",
+"records": 347
+},
+{
+"domain": "repositorio.comillas.edu",
+"records": 341
+},
+{
+"domain": "repository.inp.edu.eg",
+"records": 299
+},
+{
+"domain": "repository.ust.edu.ye",
+"records": 286
+},
+{
+"domain": "scholar.ppu.edu",
+"records": 251
+},
+{
+"domain": "repository.uobaghdad.edu.iq",
+"records": 224
+},
+{
+"domain": "icesco.org",
+"records": 195
+},
+{
+"domain": "dspace.univ-usto.dz",
+"records": 182
+},
+{
+"domain": "iris.who.int",
+"records": 170
+},
+{
+"domain": "scholar.najah.edu",
+"records": 166
+},
+{
+"domain": "dspace.nu.edu.sd",
+"records": 150
+},
+{
+"domain": "alecso.org",
+"records": 149
+},
+{
+"domain": "repository.uowasit.edu.iq",
+"records": 148
+},
+{
+"domain": "eprints.walisongo.ac.id",
+"records": 146
+},
+{
+"domain": "dspace.hebron.edu",
+"records": 141
+},
+{
+"domain": "eece.cu.edu.eg",
+"records": 134
+},
+{
+"domain": "aust.uni.ye",
+"records": 132
+},
+{
+"domain": "repository.adu.ac.ae",
+"records": 126
+},
+{
+"domain": "repository.tudelft.nl",
+"records": 110
+},
+{
+"domain": "dspace.univ-relizane.dz",
+"records": 109
+},
+{
+"domain": "dspace.elmergib.edu.ly",
+"records": 107
+},
+{
+"domain": "boa.unimib.it",
+"records": 107
+},
+{
+"domain": "lup.lub.lu.se",
+"records": 107
+},
+{
+"domain": "dspace.univ-tindouf.dz",
+"records": 105
+},
+{
+"domain": "unizwa.edu.om",
+"records": 105
+},
+{
+"domain": "thesis.unipd.it",
+"records": 104
+},
+{
+"domain": "unige.iris.cineca.it",
+"records": 100
+},
+{
+"domain": "dspace.mit.edu",
+"records": 100
+},
+{
+"domain": "fart.bu.edu.eg",
+"records": 100
+},
+{
+"domain": "uu.diva-portal.org",
+"records": 97
+},
+{
+"domain": "dspace.univ-tissemsilt.dz",
+"records": 94
+},
+{
+"domain": "repository.hess.sa",
+"records": 92
+},
+{
+"domain": "repository.uinpalopo.ac.id",
+"records": 77
+},
+{
+"domain": "etheses.whiterose.ac.uk",
+"records": 73
+},
+{
+"domain": "fart.stafpu.bu.edu.eg",
+"records": 71
+},
+{
+"domain": "ora.ox.ac.uk",
+"records": 66
+},
+{
+"domain": "etheses.dur.ac.uk",
+"records": 58
+},
+{
+"domain": "dspace.enstp.edu.dz",
+"records": 57
+},
+{
+"domain": "isdb.org",
+"records": 57
+},
+{
+"domain": "theses.fr",
+"records": 55
+},
+{
+"domain": "feng.stafpu.bu.edu.eg",
+"records": 54
+},
+{
+"domain": "lnu.diva-portal.org",
+"records": 51
+},
+{
+"domain": "theses.gla.ac.uk",
+"records": 50
+},
+{
+"domain": "escholarship.org",
+"records": 49
+},
+{
+"domain": "iris.unive.it",
+"records": 49
+},
+{
+"domain": "repository.nottingham.ac.uk",
+"records": 46
+},
+{
+"domain": "archipel.uqam.ca",
+"records": 46
+},
+{
+"domain": "fcom.stafpu.bu.edu.eg",
+"records": 46
+},
+{
+"domain": "arcadia.sba.uniroma3.it",
+"records": 43
+},
+{
+"domain": "amsdottorato.unibo.it",
+"records": 41
+},
+{
+"domain": "etheses.durham.ac.uk",
+"records": 39
+},
+{
+"domain": "unesdoc.unesco.org",
+"records": 38
+},
+{
+"domain": "beng.stafpu.bu.edu.eg",
+"records": 38
+},
+{
+"domain": "uot.edu.ly",
+"records": 37
+},
+{
+"domain": "ruor.uottawa.ca",
+"records": 35
+},
+{
+"domain": "su.diva-portal.org",
+"records": 34
+},
+{
+"domain": "eprints.hud.ac.uk",
+"records": 34
+},
+{
+"domain": "spectrum.library.concordia.ca",
+"records": 32
+},
+{
+"domain": "etheses.bham.ac.uk",
+"records": 31
+},
+{
+"domain": "repository.mbrsg.ac.ae",
+"records": 31
+},
+{
+"domain": "air.unimi.it",
+"records": 31
+},
+{
+"domain": "agrlib.cu.edu.eg",
+"records": 30
+},
+{
+"domain": "calhoun.nps.edu",
+"records": 29
+},
+{
+"domain": "fagr.stafpu.bu.edu.eg",
+"records": 29
+},
+{
+"domain": "mtrl.azhar.gov.eg",
+"records": 28
+},
+{
+"domain": "fvtm.stafpu.bu.edu.eg",
+"records": 26
+},
+{
+"domain": "eprints.glos.ac.uk",
+"records": 26
+},
+{
+"domain": "umu.diva-portal.org",
+"records": 25
+},
+{
+"domain": "researchonline.ljmu.ac.uk",
+"records": 25
+},
+{
+"domain": "fhs.diva-portal.org",
+"records": 24
+},
+{
+"domain": "shura.shu.ac.uk",
+"records": 23
+},
+{
+"domain": "yorkspace.library.yorku.ca",
+"records": 23
+},
+{
+"domain": "repub.eur.nl",
+"records": 23
+},
+{
+"domain": "depositonce.tu-berlin.de",
+"records": 22
+},
+{
+"domain": "digital.library.unt.edu",
+"records": 22
+},
+{
+"domain": "fci.stafpu.bu.edu.eg",
+"records": 22
+},
+{
+"domain": "researchportal.murdoch.edu.au",
+"records": 21
+},
+{
+"domain": "iris.uniroma3.it",
+"records": 21
+},
+{
+"domain": "edoc.ub.uni-muenchen.de",
+"records": 21
+},
+{
+"domain": "cdr.lib.unc.edu",
+"records": 20
+},
+{
+"domain": "dspace.israa.edu.ps",
+"records": 20
+},
+{
+"domain": "researchonline.lse.ac.uk",
+"records": 19
+},
+{
+"domain": "tdx.cat",
+"records": 19
+},
+{
+"domain": "jyx.jyu.fi",
+"records": 18
+},
+{
+"domain": "openknowledge.worldbank.org",
+"records": 18
+},
+{
+"domain": "aast.edu",
+"records": 18
+},
+{
+"domain": "dspace.library.uvic.ca",
+"records": 17
+},
+{
+"domain": "sh.diva-portal.org",
+"records": 17
+},
+{
+"domain": "publikationen.bibliothek.kit.edu",
+"records": 17
+},
+{
+"domain": "tesi.luiss.it",
+"records": 17
+},
+{
+"domain": "openaccess.city.ac.uk",
+"records": 16
+},
+{
+"domain": "kth.diva-portal.org",
+"records": 16
+},
+{
+"domain": "discovery.ucl.ac.uk",
+"records": 16
+},
+{
+"domain": "phd.mater.uni-mate.hu",
+"records": 16
+},
+{
+"domain": "hj.diva-portal.org",
+"records": 16
+},
+{
+"domain": "scholar.colorado.edu",
+"records": 16
+},
+{
+"domain": "ideals.illinois.edu",
+"records": 16
+},
+{
+"domain": "liu.diva-portal.org",
+"records": 16
+},
+{
+"domain": "fmed.stafpu.bu.edu.eg",
+"records": 16
+},
+{
+"domain": "collectionscanada.ca",
+"records": 15
+},
+{
+"domain": "aden-univ.net",
+"records": 15
+},
+{
+"domain": "bura.brunel.ac.uk",
+"records": 15
+},
+{
+"domain": "agritrop.cirad.fr",
+"records": 15
+},
+{
+"domain": "ul.qucosa.de",
+"records": 15
+},
+{
+"domain": "dash.harvard.edu",
+"records": 15
+},
+{
+"domain": "opus.lib.uts.edu.au",
+"records": 14
+},
+{
+"domain": "du.diva-portal.org",
+"records": 14
+},
+{
+"domain": "repository.essex.ac.uk",
+"records": 14
+},
+{
+"domain": "iris.unime.it",
+"records": 14
+},
+{
+"domain": "hig.diva-portal.org",
+"records": 13
+},
+{
+"domain": "ddd.uab.cat",
+"records": 13
+},
+{
+"domain": "atrium.lib.uoguelph.ca",
+"records": 13
+},
+{
+"domain": "archiv.ub.uni-heidelberg.de",
+"records": 13
+},
+{
+"domain": "kau.diva-portal.org",
+"records": 13
+},
+{
+"domain": "repository.uinsu.ac.id",
+"records": 13
+},
+{
+"domain": "epub.uni-regensburg.de",
+"records": 13
+},
+{
+"domain": "riull.ull.es",
+"records": 13
+},
+{
+"domain": "webthesis.biblio.polito.it",
+"records": 12
+},
+{
+"domain": "repositorio.uam.es",
+"records": 12
+},
+{
+"domain": "pure.manchester.ac.uk",
+"records": 12
+},
+{
+"domain": "cris.maastrichtuniversity.nl",
+"records": 12
+},
+{
+"domain": "qou.edu",
+"records": 12
+},
+{
+"domain": "digital.library.adelaide.edu.au",
+"records": 12
+},
+{
+"domain": "tud.qucosa.de",
+"records": 11
+},
+{
+"domain": "beta.isdb.org",
+"records": 11
+},
+{
+"domain": "eprints.bournemouth.ac.uk",
+"records": 11
+},
+{
+"domain": "repository.uwtsd.ac.uk",
+"records": 11
+},
+{
+"domain": "vtechworks.lib.vt.edu",
+"records": 11
+},
+{
+"domain": "repo.uni-hannover.de",
+"records": 11
+},
+{
+"domain": "fnur.stafpu.bu.edu.eg",
+"records": 11
+},
+{
+"domain": "fped.stafpu.bu.edu.eg",
+"records": 11
+},
+{
+"domain": "research-repository.st-andrews.ac.uk",
+"records": 10
+},
+{
+"domain": "diposit.ub.edu",
+"records": 10
+},
+{
+"domain": "dspace.up.edu.ps",
+"records": 10
+},
+{
+"domain": "dspace.library.uu.nl",
+"records": 10
+},
+{
+"domain": "acikerisim.fsm.edu.tr",
+"records": 10
+},
+{
+"domain": "vuir.vu.edu.au",
+"records": 10
+},
+{
+"domain": "real-phd.mtak.hu",
+"records": 10
+},
+{
+"domain": "ueaeprints.uea.ac.uk",
+"records": 10
+},
+{
+"domain": "iris.uniss.it",
+"records": 10
+},
+{
+"domain": "doktori.bibl.u-szeged.hu",
+"records": 10
+},
+{
+"domain": "openresearch.surrey.ac.uk",
+"records": 10
+},
+{
+"domain": "repositorio.utdt.edu",
+"records": 9
+},
+{
+"domain": "oru.diva-portal.org",
+"records": 9
+},
+{
+"domain": "repositorio-aberto.up.pt",
+"records": 9
+},
+{
+"domain": "stud.epsilon.slu.se",
+"records": 9
+},
+{
+"domain": "summit.sfu.ca",
+"records": 9
+},
+{
+"domain": "westminsterresearch.westminster.ac.uk",
+"records": 9
+},
+{
+"domain": "drum.lib.umd.edu",
+"records": 9
+},
+{
+"domain": "researchcommons.waikato.ac.nz",
+"records": 9
+},
+{
+"domain": "doras.dcu.ie",
+"records": 9
+},
+{
+"domain": "fsc.stafpu.bu.edu.eg",
+"records": 9
+},
+{
+"domain": "fapa.stafpu.bu.edu.eg",
+"records": 8
+},
+{
+"domain": "mspace.lib.umanitoba.ca",
+"records": 8
+},
+{
+"domain": "access.archive-ouverte.unige.ch",
+"records": 8
+},
+{
+"domain": "iris.unitn.it",
+"records": 8
+},
+{
+"domain": "thesis.eur.nl",
+"records": 8
+},
+{
+"domain": "iris.unica.it",
+"records": 8
+},
+{
+"domain": "epub.ub.uni-muenchen.de",
+"records": 8
+},
+{
+"domain": "dspacecris-nc1.mandela.ac.za",
+"records": 8
+},
+{
+"domain": "i-rep.emu.edu.tr",
+"records": 8
+},
+{
+"domain": "kops.uni-konstanz.de",
+"records": 8
+},
+{
+"domain": "iris.unito.it",
+"records": 8
+},
+{
+"domain": "dspace.stir.ac.uk",
+"records": 8
+},
+{
+"domain": "eldorado.tu-dortmund.de",
+"records": 8
+},
+{
+"domain": "hh.diva-portal.org",
+"records": 7
+},
+{
+"domain": "centaur.reading.ac.uk",
+"records": 7
+},
+{
+"domain": "researchonline.jcu.edu.au",
+"records": 7
+},
+{
+"domain": "pure.rug.nl",
+"records": 7
+},
+{
+"domain": "ltu.diva-portal.org",
+"records": 7
+},
+{
+"domain": "scholarsbank.uoregon.edu",
+"records": 7
+},
+{
+"domain": "researchportal.scu.edu.au",
+"records": 7
+},
+{
+"domain": "ciencia.lasalle.edu.co",
+"records": 7
+},
+{
+"domain": "repositories.lib.utexas.edu",
+"records": 7
+},
+{
+"domain": "hb.diva-portal.org",
+"records": 6
+},
+{
+"domain": "biblio.ugent.be",
+"records": 6
+},
+{
+"domain": "rodin.uca.es",
+"records": 6
+},
+{
+"domain": "fedu.stafpu.bu.edu.eg",
+"records": 6
+},
+{
+"domain": "minds.wisc.edu",
+"records": 6
+},
+{
+"domain": "katalog.marmara.edu.tr",
+"records": 6
+},
+{
+"domain": "fsed.stafpu.bu.edu.eg",
+"records": 6
+},
+{
+"domain": "repository.nwu.ac.za",
+"records": 6
+},
+{
+"domain": "discovery.dundee.ac.uk",
+"records": 6
+},
+{
+"domain": "repositorio.unb.br",
+"records": 6
+},
+{
+"domain": "ourarchive.otago.ac.nz",
+"records": 6
+},
+{
+"domain": "epub.uni-bayreuth.de",
+"records": 6
+},
+{
+"domain": "eprints.usm.my",
+"records": 6
+},
+{
+"domain": "academica-e.unavarra.es",
+"records": 5
+},
+{
+"domain": "amf.org.ae",
+"records": 5
+},
+{
+"domain": "mdh.diva-portal.org",
+"records": 5
+},
+{
+"domain": "avesis.inonu.edu.tr",
+"records": 5
+},
+{
+"domain": "udspace.udel.edu",
+"records": 5
+},
+{
+"domain": "repository.londonmet.ac.uk",
+"records": 5
+},
+{
+"domain": "kar.kent.ac.uk",
+"records": 5
+},
+{
+"domain": "research.gold.ac.uk",
+"records": 5
+},
+{
+"domain": "archive-ouverte.unige.ch",
+"records": 5
+},
+{
+"domain": "sedici.unlp.edu.ar",
+"records": 5
+},
+{
+"domain": "arxiv.org",
+"records": 5
+},
+{
+"domain": "scholar.ucu.ac.ug",
+"records": 5
+},
+{
+"domain": "researchonline.lshtm.ac.uk",
+"records": 5
+},
+{
+"domain": "dspace.vsb.cz",
+"records": 5
+},
+{
+"domain": "su-plus.strathmore.edu",
+"records": 5
+},
+{
+"domain": "repositorio.unesp.br",
+"records": 5
+},
+{
+"domain": "zaguan.unizar.es",
+"records": 5
+},
+{
+"domain": "repository.libertadores.edu.co",
+"records": 5
+},
+{
+"domain": "rephip.unr.edu.ar",
+"records": 5
+},
+{
+"domain": "pure.eur.nl",
+"records": 5
+},
+{
+"domain": "eprints.lancs.ac.uk",
+"records": 5
+},
+{
+"domain": "eprints.uny.ac.id",
+"records": 4
+},
+{
+"domain": "bth.diva-portal.org",
+"records": 4
+},
+{
+"domain": "research.usc.edu.au",
+"records": 4
+},
+{
+"domain": "uhra.herts.ac.uk",
+"records": 4
+},
+{
+"domain": "ekhnuir.karazin.ua",
+"records": 4
+},
+{
+"domain": "elib.dlr.de",
+"records": 4
+},
+{
+"domain": "tede.unioeste.br",
+"records": 4
+},
+{
+"domain": "rucore.libraries.rutgers.edu",
+"records": 4
+},
+{
+"domain": "repositorio.unican.es",
+"records": 4
+},
+{
+"domain": "orbi.uliege.be",
+"records": 4
+},
+{
+"domain": "iris.uniroma1.it",
+"records": 4
+},
+{
+"domain": "dea.lib.unideb.hu",
+"records": 4
+},
+{
+"domain": "oops.uni-oldenburg.de",
+"records": 4
+},
+{
+"domain": "riuma.uma.es",
+"records": 4
+},
+{
+"domain": "dspace.uce.edu.ec",
+"records": 4
+},
+{
+"domain": "openresearch.ocadu.ca",
+"records": 4
+},
+{
+"domain": "d-nb.info",
+"records": 4
+},
+{
+"domain": "repositorio.ufmg.br",
+"records": 4
+},
+{
+"domain": "amslaurea.unibo.it",
+"records": 4
+},
+{
+"domain": "iro.uiowa.edu",
+"records": 4
+},
+{
+"domain": "researchspace.ukzn.ac.za",
+"records": 4
+},
+{
+"domain": "acikkaynak.bilecik.edu.tr",
+"records": 4
+},
+{
+"domain": "cronfa.swan.ac.uk",
+"records": 4
+},
+{
+"domain": "publications.aston.ac.uk",
+"records": 4
+},
+{
+"domain": "knowledgecommons.lakeheadu.ca",
+"records": 4
+},
+{
+"domain": "miun.diva-portal.org",
+"records": 3
+},
+{
+"domain": "archimer.ifremer.fr",
+"records": 3
+},
+{
+"domain": "bu.edu.eg",
+"records": 3
+},
+{
+"domain": "infoscience.epfl.ch",
+"records": 3
+},
+{
+"domain": "ir.cwi.nl",
+"records": 3
+},
+{
+"domain": "sure.sunderland.ac.uk",
+"records": 3
+},
+{
+"domain": "tubaf.qucosa.de",
+"records": 3
+},
+{
+"domain": "mau.diva-portal.org",
+"records": 3
+},
+{
+"domain": "rune.une.edu.au",
+"records": 3
+},
+{
+"domain": "clok.uclan.ac.uk",
+"records": 3
+},
+{
+"domain": "publications.tno.nl",
+"records": 3
+},
+{
+"domain": "opac.ll.chiba-u.jp",
+"records": 3
+},
+{
+"domain": "duepublico2.uni-due.de",
+"records": 3
+},
+{
+"domain": "iris.polito.it",
+"records": 3
+},
+{
+"domain": "gulfkids.com",
+"records": 3
+},
+{
+"domain": "aoad.org",
+"records": 3
+},
+{
+"domain": "repository.uantwerpen.be",
+"records": 3
+},
+{
+"domain": "theses.hal.science",
+"records": 3
+},
+{
+"domain": "hss-opus.ub.ruhr-uni-bochum.de",
+"records": 3
+},
+{
+"domain": "aisberg.unibg.it",
+"records": 3
+},
+{
+"domain": "repository.ub.edu.bi",
+"records": 3
+},
+{
+"domain": "pureadmin.qub.ac.uk",
+"records": 3
+},
+{
+"domain": "monarch.qucosa.de",
+"records": 3
+},
+{
+"domain": "lauda.ulapland.fi",
+"records": 3
+},
+{
+"domain": "ruja.ujaen.es",
+"records": 3
+},
+{
+"domain": "bindani.izt.uam.mx",
+"records": 3
+},
+{
+"domain": "repository.unhas.ac.id",
+"records": 3
+},
+{
+"domain": "open-access.bcu.ac.uk",
+"records": 3
+},
+{
+"domain": "rio.upo.es",
+"records": 3
+},
+{
+"domain": "freidok.uni-freiburg.de",
+"records": 3
+},
+{
+"domain": "repositorio.udesa.edu.ar",
+"records": 3
+},
+{
+"domain": "research.vu.nl",
+"records": 3
+},
+{
+"domain": "univerlag.uni-goettingen.de",
+"records": 3
+},
+{
+"domain": "avesis.sdu.edu.tr",
+"records": 3
+},
+{
+"domain": "api.research-repository.uwa.edu.au",
+"records": 3
+},
+{
+"domain": "iris.unipa.it",
+"records": 3
+},
+{
+"domain": "repository.unimilitar.edu.co",
+"records": 3
+},
+{
+"domain": "edepot.wur.nl",
+"records": 3
+},
+{
+"domain": "research.unipd.it",
+"records": 2
+},
+{
+"domain": "iris.unimol.it",
+"records": 2
+},
+{
+"domain": "bdm.unb.br",
+"records": 2
+},
+{
+"domain": "hkr.diva-portal.org",
+"records": 2
+},
+{
+"domain": "repositorio.ufsc.br",
+"records": 2
+},
+{
+"domain": "minerva-access.unimelb.edu.au",
+"records": 2
+},
+{
+"domain": "avesis.marmara.edu.tr",
+"records": 2
+},
+{
+"domain": "accedacris.ulpgc.es",
+"records": 2
+},
+{
+"domain": "iris.unibocconi.it",
+"records": 2
+},
+{
+"domain": "tel.archives-ouvertes.fr",
+"records": 2
+},
+{
+"domain": "research-api.cbs.dk",
+"records": 2
+},
+{
+"domain": "publications.lib.chalmers.se",
+"records": 2
+},
+{
+"domain": "repositorio.metodista.br",
+"records": 2
+},
+{
+"domain": "repositum.tuwien.at",
+"records": 2
+},
+{
+"domain": "dspace.sunyconnect.suny.edu",
+"records": 2
+},
+{
+"domain": "pure.qub.ac.uk",
+"records": 2
+},
+{
+"domain": "eprints.lib.hokudai.ac.jp",
+"records": 2
+},
+{
+"domain": "taju.uniarts.fi",
+"records": 2
+},
+{
+"domain": "knowledge.lancashire.ac.uk",
+"records": 2
+},
+{
+"domain": "krex.k-state.edu",
+"records": 2
+},
+{
+"domain": "arts.units.it",
+"records": 2
+},
+{
+"domain": "sfera.unife.it",
+"records": 2
+},
+{
+"domain": "techscience.com",
+"records": 2
+},
+{
+"domain": "up-rid.up.ac.pa",
+"records": 2
+},
+{
+"domain": "repository.uwl.ac.uk",
+"records": 2
+},
+{
+"domain": "rua.ua.es",
+"records": 2
+},
+{
+"domain": "repositorium.uni-muenster.de",
+"records": 2
+},
+{
+"domain": "avesis.omu.edu.tr",
+"records": 2
+},
+{
+"domain": "idus.us.es",
+"records": 2
+},
+{
+"domain": "doktori.uni-sopron.hu",
+"records": 2
+},
+{
+"domain": "iris.luiss.it",
+"records": 2
+},
+{
+"domain": "ub-ir.bolton.ac.uk",
+"records": 2
+},
+{
+"domain": "repositorio.ufpb.br",
+"records": 2
+},
+{
+"domain": "minerva.usc.gal",
+"records": 2
+},
+{
+"domain": "etd.ohiolink.edu",
+"records": 2
+},
+{
+"domain": "e-archivo.uc3m.es",
+"records": 2
+},
+{
+"domain": "erepo.uef.fi",
+"records": 2
+},
+{
+"domain": "repositorium.uminho.pt",
+"records": 2
+},
+{
+"domain": "docnum.univ-lorraine.fr",
+"records": 2
+},
+{
+"domain": "repository.uniminuto.edu",
+"records": 2
+},
+{
+"domain": "art.torvergata.it",
+"records": 2
+},
+{
+"domain": "kfs.edu.eg",
+"records": 2
+},
+{
+"domain": "ri.ufs.br",
+"records": 1
+},
+{
+"domain": "iris.unisr.it",
+"records": 1
+},
+{
+"domain": "tede2.ufrpe.br",
+"records": 1
+},
+{
+"domain": "rei.iteso.mx",
+"records": 1
+},
+{
+"domain": "eprints.qut.edu.au",
+"records": 1
+},
+{
+"domain": "avesis.erciyes.edu.tr",
+"records": 1
+},
+{
+"domain": "avesis.istanbul.edu.tr",
+"records": 1
+},
+{
+"domain": "eprints.ucm.es",
+"records": 1
+},
+{
+"domain": "dspace.ucuenca.edu.ec",
+"records": 1
+},
+{
+"domain": "repository.udistrital.edu.co",
+"records": 1
+},
+{
+"domain": "eresearch.qmu.ac.uk",
+"records": 1
+},
+{
+"domain": "alejandria.poligran.edu.co",
+"records": 1
+},
+{
+"domain": "repositorio.ifmg.edu.br",
+"records": 1
+},
+{
+"domain": "reflexion.hec.ca",
+"records": 1
+},
+{
+"domain": "repozitorij.uni-lj.si",
+"records": 1
+},
+{
+"domain": "norma.ncirl.ie",
+"records": 1
+},
+{
+"domain": "gsrs.cu.edu.eg",
+"records": 1
+},
+{
+"domain": "air.uniud.it",
+"records": 1
+},
+{
+"domain": "search-academy.com",
+"records": 1
+},
+{
+"domain": "avesis.cu.edu.tr",
+"records": 1
+},
+{
+"domain": "avesis.ankara.edu.tr",
+"records": 1
+},
+{
+"domain": "repositorio.ufpe.br",
+"records": 1
+},
+{
+"domain": "vbn.aau.dk",
+"records": 1
+},
+{
+"domain": "kluedo.ub.uni-kl.de",
+"records": 1
+},
+{
+"domain": "pure.tue.nl",
+"records": 1
+},
+{
+"domain": "umontreal.scholaris.ca",
+"records": 1
+},
+{
+"domain": "hal.science",
+"records": 1
+},
+{
+"domain": "publishup.uni-potsdam.de",
+"records": 1
+},
+{
+"domain": "radar.brookes.ac.uk",
+"records": 1
+},
+{
+"domain": "tauja.ujaen.es",
+"records": 1
+},
+{
+"domain": "repositorio.udesc.br",
+"records": 1
+},
+{
+"domain": "avesis.anadolu.edu.tr",
+"records": 1
+},
+{
+"domain": "ir.uitm.edu.my",
+"records": 1
+},
+{
+"domain": "repositorio.uca.edu.ar",
+"records": 1
+},
+{
+"domain": "repository.up.ac.za",
+"records": 1
+},
+{
+"domain": "avesis.gazi.edu.tr",
+"records": 1
+},
+{
+"domain": "opus.ph-heidelberg.de",
+"records": 1
+},
+{
+"domain": "manaraa.com",
+"records": 1
+},
+{
+"domain": "ajs.scholasticahq.com",
+"records": 1
+},
+{
+"domain": "dspace.ups.edu.ec",
+"records": 1
+},
+{
+"domain": "repositori.urv.cat",
+"records": 1
+},
+{
+"domain": "repository.univ-oeb.dz",
+"records": 1
+},
+{
+"domain": "researchdiscovery.drexel.edu",
+"records": 1
+},
+{
+"domain": "backend.production.deepblue-documents.lib.umich.edu",
+"records": 1
+},
+{
+"domain": "repositorio.unimayor.edu.co",
+"records": 1
+},
+{
+"domain": "dspace.sti.ufcg.edu.br",
+"records": 1
+},
+{
+"domain": "dspace.espol.edu.ec",
+"records": 1
+},
+{
+"domain": "openstarts.units.it",
+"records": 1
+},
+{
+"domain": "worldcustomsjournal.org",
+"records": 1
+},
+{
+"domain": "recil.ulusofona.pt",
+"records": 1
+},
+{
+"domain": "prod-ms-be.lib.mcmaster.ca",
+"records": 1
+},
+{
+"domain": "irinsubria.uninsubria.it",
+"records": 1
+},
+{
+"domain": "doi.org",
+"records": 1
+},
+{
+"domain": "eprints.uanl.mx",
+"records": 1
+},
+{
+"domain": "repositorio.unaula.edu.co",
+"records": 1
+},
+{
+"domain": "iris.unicas.it",
+"records": 1
+},
+{
+"domain": "rdu.unc.edu.ar",
+"records": 1
+},
+{
+"domain": "air.unipr.it",
+"records": 1
+},
+{
+"domain": "elib.uni-stuttgart.de",
+"records": 1
+},
+{
+"domain": "titula.universidadeuropea.com",
+"records": 1
+},
+{
+"domain": "koara.lib.keio.ac.jp",
+"records": 1
+},
+{
+"domain": "eprints.ums.ac.id",
+"records": 1
+},
+{
+"domain": "library.birzeit.edu",
+"records": 1
+},
+{
+"domain": "iris.unisa.it",
+"records": 1
+},
+{
+"domain": "dspace.zcu.cz",
+"records": 1
+},
+{
+"domain": "series.francoangeli.it",
+"records": 1
+},
+{
+"domain": "drasah.com",
+"records": 1
+},
+{
+"domain": "scholar.alaqsa.edu.ps",
+"records": 1
+},
+{
+"domain": "eprints.ums.edu.my",
+"records": 1
+},
+{
+"domain": "researchbank.ac.nz",
+"records": 1
+},
+{
+"domain": "bibliotecas.ucasal.edu.ar",
+"records": 1
+},
+{
+"domain": "avesis.comu.edu.tr",
+"records": 1
+},
+{
+"domain": "ekmair.ukma.edu.ua",
+"records": 1
+},
+{
+"domain": "repositorio.ufu.br",
+"records": 1
+},
+{
+"domain": "jlcr.diu.edu",
+"records": 1
+},
+{
+"domain": "ir.unisa.ac.za",
+"records": 1
+},
+{
+"domain": "repository.uamerica.edu.co",
+"records": 1
+},
+{
+"domain": "gih.diva-portal.org",
+"records": 1
+},
+{
+"domain": "libdoc.whz.de",
+"records": 1
+},
+{
+"domain": "tede2.espm.br",
+"records": 1
+},
+{
+"domain": "rosdok.uni-rostock.de",
+"records": 1
+},
+{
+"domain": "odr.chalmers.se",
+"records": 1
+},
+{
+"domain": "acikerisim.msgsu.edu.tr",
+"records": 1
+},
+{
+"domain": "dspace.onu.edu.ua",
+"records": 1
+},
+{
+"domain": "avesis.deu.edu.tr",
+"records": 1
+},
+{
+"domain": "elartu.tntu.edu.ua",
+"records": 1
+},
+{
+"domain": "mural.maynoothuniversity.ie",
+"records": 1
+},
+{
+"domain": "uokufa.edu.iq",
+"records": 1
+},
+{
+"domain": "hv.diva-portal.org",
+"records": 1
+},
+{
+"domain": "osuva.uwasa.fi",
+"records": 1
+},
+{
+"domain": "pa.bibdigital.ucc.edu.ar",
+"records": 1
+},
+{
+"domain": "mcgill.scholaris.ca",
+"records": 1
+},
+{
+"domain": "repositorium.sdum.uminho.pt",
+"records": 1
+},
+{
+"domain": "repository.umng.edu.co",
+"records": 1
+},
+{
+"domain": "dspace.uevora.pt",
+"records": 1
+},
+{
+"domain": "asianethnology.org",
+"records": 1
+},
+{
+"domain": "repositorio.ual.es",
+"records": 1
+},
+{
+"domain": "nectar.northampton.ac.uk",
+"records": 1
+},
+{
+"domain": "elar.urfu.ru",
+"records": 1
+},
+{
+"domain": "eprints.poltekkesjogja.ac.id",
+"records": 1
+},
+{
+"domain": "ri.uea.edu.br",
+"records": 1
+},
+{
+"domain": "publicatt.unicatt.it",
+"records": 1
+},
+{
+"domain": "irl.umsl.edu",
+"records": 1
+},
+{
+"domain": "ir.library.louisville.edu",
+"records": 1
+},
+{
+"domain": "digitalcommons.memphis.edu",
+"records": 1
+},
+{
+"domain": "orthopedicreviews.openmedicalpublishing.org",
+"records": 1
+},
+{
+"domain": "scholarlypublications.universiteitleiden.nl",
+"records": 1
+},
+{
+"domain": "jprm.scholasticahq.com",
+"records": 1
+},
+{
+"domain": "nora.nerc.ac.uk",
+"records": 1
+},
+{
+"domain": "ris.utwente.nl",
+"records": 1
+},
+{
+"domain": "srv5.eulc.edu.eg",
+"records": 1
+},
+{
+"domain": "dk.um.si",
+"records": 1
+},
+{
+"domain": "his.diva-portal.org",
+"records": 1
+},
+{
+"domain": "eprints.chi.ac.uk",
+"records": 1
+},
+{
+"domain": "research.tue.nl",
+"records": 1
+},
+{
+"domain": "pure.uva.nl",
+"records": 1
+},
+{
+"domain": "rcs.studenttheses.ub.rug.nl",
+"records": 1
+},
+{
+"domain": "repository.gchumanrights.org",
+"records": 1
+},
+{
+"domain": "scholarworks.iu.edu",
+"records": 1
+},
+{
+"domain": "carleton.scholaris.ca",
+"records": 1
+},
+{
+"domain": "ir.lib.uth.gr",
+"records": 1
+},
+{
+"domain": "archivum.grupomarista.org.br",
+"records": 1
+},
+{
+"domain": "avesis.gsu.edu.tr",
+"records": 1
+},
+{
+"domain": "norden.diva-portal.org",
+"records": 1
+},
+{
+"domain": "avesis.atauni.edu.tr",
+"records": 1
+},
+{
+"domain": "open.uni-marburg.de",
+"records": 1
+},
+{
+"domain": "repositorio.una.edu.ni",
+"records": 1
+},
+{
+"domain": "research.uca.ac.uk",
+"records": 1
+},
+{
+"domain": "air.iuav.it",
+"records": 1
+},
+{
+"domain": "utheme.utoulouse.fr",
+"records": 1
+},
+{
+"domain": "ricerca.sns.it",
+"records": 1
+},
+{
+"domain": "digitalcollection.zhaw.ch",
+"records": 1
+},
+{
+"domain": "repositorio.sibdi.ucr.ac.cr",
+"records": 1
+},
+{
+"domain": "backend.orbit.dtu.dk",
+"records": 1
+},
+{
+"domain": "helda.helsinki.fi",
+"records": 1
+},
+{
+"domain": "docta.ucm.es",
+"records": 1
+},
+{
+"domain": "repozytorium.amu.edu.pl",
+"records": 1
+},
+{
+"domain": "spiral.imperial.ac.uk",
+"records": 1
+},
+{
+"domain": "periodicorease.pro.br",
+"records": 1
+},
+{
+"domain": "avesis.bilecik.edu.tr",
+"records": 1
+},
+{
+"domain": "rep.szerep.sze.hu",
+"records": 1
+},
+{
+"domain": "repositorio.uepb.edu.br",
+"records": 1
+},
+{
+"domain": "repositorio.pascualbravo.edu.co",
+"records": 1
+},
+{
+"domain": "cris.brighton.ac.uk",
+"records": 1
+},
+{
+"domain": "iris.sissa.it",
+"records": 1
+},
+{
+"domain": "evnuir.vnu.edu.ua",
+"records": 1
+},
+{
+"domain": "tede2.pucrs.br",
+"records": 1
+},
+{
+"domain": "repositoriodigital.ipn.mx",
+"records": 1
+},
+{
+"domain": "repository.kpi.kharkov.ua",
+"records": 1
+},
+{
+"domain": "cdn.techscience.press",
+"records": 1
+},
+{
+"domain": "eprints.undip.ac.id",
+"records": 1
+},
+{
+"domain": "u-pad.unimc.it",
+"records": 1
+},
+{
+"domain": "srv1.eulc.edu.eg",
+"records": 1
+},
+{
+"domain": "avesis.hacettepe.edu.tr",
+"records": 1
+},
+{
+"domain": "repository.sspu.edu.ua",
+"records": 1
+},
+{
+"domain": "maxwell.vrac.puc-rio.br",
+"records": 1
+},
+{
+"domain": "mel.cgiar.org",
+"records": 1
+},
+{
+"domain": "repository.upenn.edu",
+"records": 1
+},
+{
+"domain": "esirc.emporia.edu",
+"records": 1
+},
+{
+"domain": "repositorio.unbosque.edu.co",
+"records": 1
+},
+{
+"domain": "uwspace.uwaterloo.ca",
+"records": 1
+},
+{
+"domain": "upcommons.upc.edu",
+"records": 1
+},
+{
+"domain": "ualresearchonline.arts.ac.uk",
+"records": 1
+},
+{
+"domain": "bear.buckingham.ac.uk",
+"records": 1
+},
+{
+"domain": "ths.diva-portal.org",
+"records": 1
+},
+{
+"domain": "repository.unpas.ac.id",
+"records": 1
+},
+{
+"domain": "avesis.yyu.edu.tr",
+"records": 1
+},
+{
+"domain": "dspace.cuni.cz",
+"records": 1
+},
+{
+"domain": "trepo.tuni.fi",
+"records": 1
+},
+{
+"domain": "avesis.ebyu.edu.tr",
+"records": 1
+},
+{
+"domain": "eprints.staffs.ac.uk",
+"records": 1
+}
+]
+}
