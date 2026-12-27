@@ -1,0 +1,90 @@
+name: إعادة بناء فهرس المقالات
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rebuild-article-index.yml'
+      - '.github/scripts/rebuild_article_index.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-article-index
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            data/art/meta
+            .github/scripts
+            .github/workflows
+
+      - name: Build the article index from current meta shards and commit it
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          cp .github/scripts/rebuild_article_index.py /tmp/rebuild_article_index.py
+          SNAP="$(git rev-parse HEAD)"
+
+          for attempt in 1 2 3; do
+            echo "=== attempt $attempt (snapshot $SNAP) ==="
+            rm -rf /tmp/newix
+            python3 /tmp/rebuild_article_index.py --meta data/art/meta --out /tmp/newix
+            python3 /tmp/rebuild_article_index.py --verify --meta data/art/meta --ix /tmp/newix
+
+            git fetch --depth=1 origin main
+            LATEST="$(git rev-parse FETCH_HEAD)"
+            META_SNAP="$(git rev-parse "$SNAP:data/art/meta")"
+            META_LATEST="$(git rev-parse "$LATEST:data/art/meta")"
+
+            if [ "$META_SNAP" != "$META_LATEST" ]; then
+              echo "meta changed during build; rebuilding on the new snapshot"
+              SNAP="$LATEST"
+              git sparse-checkout set data/art/meta .github/scripts .github/workflows
+              git reset --hard "$SNAP"
+              continue
+            fi
+
+            if [ "$LATEST" != "$(git rev-parse HEAD)" ]; then
+              echo "branch advanced without meta changes; rebasing the replacement onto it"
+              git sparse-checkout set data/art/meta .github/scripts .github/workflows
+              git reset --hard "$LATEST"
+              SNAP="$LATEST"
+            fi
+
+            git sparse-checkout add data/art/ix
+            rm -rf data/art/ix
+            mkdir -p data/art
+            cp -r /tmp/newix data/art/ix
+            git add -A data/art/ix
+            if git diff --cached --quiet; then
+              echo "index already up to date; nothing to commit"
+              exit 0
+            fi
+            git commit -m 'إعادة بناء فهرس المقالات من شظايا meta الحالية'
+            if PUSH_OUT="$(git push origin HEAD:main 2>&1)"; then
+              echo "$PUSH_OUT"
+              echo "pushed rebuilt article index"
+              exit 0
+            fi
+            echo "$PUSH_OUT"
+            if printf '%s' "$PUSH_OUT" | grep -qiE '403|permission|protected branch'; then
+              echo "push refused for permission/protection reasons; not retrying" >&2
+              exit 1
+            fi
+            echo "push rejected; will re-check meta and retry safely"
+          done
+
+          echo "could not land the rebuilt index after 3 attempts" >&2
+          exit 1
