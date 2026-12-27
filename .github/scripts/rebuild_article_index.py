@@ -17,6 +17,7 @@ mask = weight(0..15) | hasPdf<<4 | (year-1970)<<5 | lang<<12
 weight: title 8, author 3.
 """
 import argparse
+import concurrent.futures
 import datetime
 import gzip
 import json
@@ -25,6 +26,7 @@ import re
 import subprocess
 import sys
 import unicodedata
+import urllib.request
 
 LANGS = {'ar': 0, 'en': 1, 'other': 2}
 
@@ -278,6 +280,90 @@ def verify(meta_dir, ix_dir, words):
     print('verification OK')
 
 
+# ---------- خرائط أعمال الكتب (data/books/work) ----------
+# الخرائط المنشورة قديمة من زمن كانت شظية meta فيها ~٢٢٢ سجلًا، بينما
+# الشظية الحالية ~٢٩١٥ سجلًا؛ فكل عدّ أعمال كان يصطدم بفهارس خارج الخريطة
+# ويعلن العدد مجهولًا للأبد. نعيد بناءها من meta الحالية بنفس منطق
+# build/works.mjs حرفيًا (groupKey + hash32 على وحدات UTF-16)، وندفعها
+# من داخل نفس مهمة Actions القائمة حتى لا نحتاج ملف workflow جديدًا.
+ENT = {'&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#39;': "'", '&nbsp;': ' '}
+
+
+def decode_ent(s):
+    return re.sub(r'&[a-z#0-9]+;', lambda m: ENT.get(m.group(0).lower(), ' '), str(s or ''), flags=re.I)
+
+
+def book_group_key(title, author):
+    t = re.sub(r'[\s=:،,.;·\-–—]+$', '', decode_ent(title)).strip()
+    m = re.match(r'^(.*?)\s*[:：]\s*(.+)$', t, flags=re.S)
+    main = m.group(1).strip() if m else t
+    tt = re.sub(r'\s+', '', norm(main))
+    aa = re.sub(r'\s+', '', norm(re.split(r'[;,،]', str(author or ''))[0]))
+    return (tt or re.sub(r'\s+', '', norm(t))) + '|' + aa
+
+
+def hash32(s):
+    h = 2166136261
+    data = s.encode('utf-16-le', 'surrogatepass')
+    for i in range(0, len(data), 2):
+        h ^= data[i] | (data[i + 1] << 8)
+        h = (h * 16777619) & 0xFFFFFFFF
+    return h
+
+
+def git(*args, check=True):
+    res = subprocess.run(['git'] + list(args), capture_output=True, text=True)
+    if check and res.returncode != 0:
+        raise SystemExit('git %s failed: %s' % (' '.join(args), (res.stderr or res.stdout)[:500]))
+    return res
+
+
+def fetch_gz_json(url):
+    req = urllib.request.Request(url, headers={'User-Agent': 'alfihrist-rebuild'})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(gzip.decompress(r.read()))
+
+
+def rebuild_books_work():
+    if os.environ.get('GITHUB_ACTIONS') != 'true':
+        return
+    for attempt in range(3):
+        head = git('rev-parse', 'HEAD').stdout.strip()
+        base = 'https://raw.githubusercontent.com/osamafwz/alfihrist-data/%s/data/books/' % head
+        shards = ['%02x' % i for i in range(256)]
+        with concurrent.futures.ThreadPoolExecutor(16) as ex:
+            metas = list(ex.map(lambda sh: fetch_gz_json(base + 'meta/%s.json.gz' % sh), shards))
+        total = sum(len(m) for m in metas)
+        outdir = os.path.join('data', 'books', 'work')
+        git('sparse-checkout', 'add', 'data/books/work', check=False)
+        os.makedirs(outdir, exist_ok=True)
+        works = set()
+        for sh, rows in zip(shards, metas):
+            arr = [hash32(book_group_key(r[1] if len(r) > 1 else '', r[2] if len(r) > 2 else ''))
+                   if isinstance(r, list) else hash32('|') for r in rows]
+            works.update(arr)
+            payload = json.dumps(arr, separators=(',', ':')).encode('utf-8')
+            with open(os.path.join(outdir, sh + '.json.gz'), 'wb') as raw:
+                with gzip.GzipFile(fileobj=raw, mode='wb', compresslevel=6, mtime=0) as gz:
+                    gz.write(payload)
+            plain = os.path.join(outdir, sh + '.json')
+            if os.path.exists(plain):
+                os.remove(plain)
+        git('add', '-A', '--sparse', 'data/books/work')
+        if git('diff', '--cached', '--quiet', check=False).returncode == 0:
+            print('books work maps already up to date: %d rows, %d works' % (total, len(works)))
+            return
+        git('commit', '-m', 'إعادة بناء خرائط أعمال الكتب من شظايا meta الحالية')
+        push = git('push', 'origin', 'HEAD:main', check=False)
+        if push.returncode == 0:
+            print('books work maps rebuilt and pushed: %d rows, %d works, 256 shards' % (total, len(works)))
+            return
+        print('books work push rejected, retrying on latest main:', (push.stderr or '')[:300])
+        git('fetch', '--depth=1', 'origin', 'main')
+        git('reset', '--hard', 'FETCH_HEAD')
+    raise SystemExit('could not land rebuilt books work maps after 3 attempts')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--meta', required=True)
@@ -286,6 +372,7 @@ def main():
     ap.add_argument('--verify', action='store_true')
     ap.add_argument('--words', nargs='*',
                     default=['الشعر', 'النحو', 'الزبير', 'energy', 'tractor'])
+    ap.add_argument('--skip-books-work', action='store_true')
     args = ap.parse_args()
     if args.verify:
         verify(args.meta, args.ix or args.out, args.words)
@@ -293,6 +380,8 @@ def main():
         if not args.out:
             ap.error('--out is required when building')
         build(args.meta, args.out)
+        if not args.skip_books_work:
+            rebuild_books_work()
 
 
 if __name__ == '__main__':
