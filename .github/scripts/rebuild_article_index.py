@@ -364,6 +364,73 @@ def rebuild_books_work():
     raise SystemExit('could not land rebuilt books work maps after 3 attempts')
 
 
+# ---------- تقسيم شظية «ال» في فهرس الكتب ----------
+# فهرس الكتب بلا قواعد تقسيم: كل كلمة معرّفة بـ«ال» في شظية واحدة
+# 627_644 حجمها ١٢ ميجا مضغوطة، فأي بحث فيه كلمة معرّفة يستنى تنزيلها
+# وفكّها وعدّها قبل أول كارت كتاب (قياس حي: ١١٫٧ ثانية للشظية وحدها،
+# وكروت الكتب بعد ~٢٩ ثانية). نقسمها بأول ٤ حروف مثل فهرس المقالات
+# ونضيف قاعدة split في المانيفست، والأصلية تبقى لكلمة «ال» نفسها
+# ولعملاء الكاش القديم.
+def shard_file(key):
+    return '_'.join(format(ord(c), 'x') for c in key)
+
+
+def split_books_al():
+    if os.environ.get('GITHUB_ACTIONS') != 'true':
+        return
+    for attempt in range(3):
+        head = git('rev-parse', 'HEAD').stdout.strip()
+        base = 'https://raw.githubusercontent.com/osamafwz/alfihrist-data/%s/data/books/ix/' % head
+        req = urllib.request.Request(base + 'manifest.json',
+                                     headers={'User-Agent': 'alfihrist-rebuild'})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            manifest = json.loads(r.read())
+        split = manifest.get('split') or []
+        if any(p == 'ال' for p, _ in split):
+            print('books al shard already split: %r' % (split,))
+            return
+        shard = fetch_gz_json(base + '627_644.json.gz')
+        groups = {}
+        for tok, post in shard.items():
+            key = tok[:4] if len(tok) >= 4 else tok
+            groups.setdefault(key, {})[tok] = post
+        outdir = os.path.join('data', 'books', 'ix')
+        git('sparse-checkout', 'add', 'data/books/ix/manifest.json', check=False)
+        os.makedirs(outdir, exist_ok=True)
+        written = []
+        for key, part in groups.items():
+            if key == 'ال':
+                continue
+            name = shard_file(key) + '.json.gz'
+            payload = json.dumps(part, ensure_ascii=False,
+                                 separators=(',', ':')).encode('utf-8')
+            with open(os.path.join(outdir, name), 'wb') as raw:
+                with gzip.GzipFile(fileobj=raw, mode='wb', compresslevel=6, mtime=0) as gz:
+                    gz.write(payload)
+            written.append(os.path.join(outdir, name))
+        manifest['split'] = split + [['ال', 4]]
+        manifest['files'] = int(manifest.get('files') or 0) + len(written)
+        manifest['keys'] = int(manifest.get('keys') or 0) + len(written)
+        with open(os.path.join(outdir, 'manifest.json'), 'w', encoding='utf-8') as f:
+            json.dump(manifest, f, ensure_ascii=False)
+        git('add', '-A', '--sparse', 'data/books/ix/manifest.json', *written)
+        if git('diff', '--cached', '--quiet', check=False).returncode == 0:
+            print('books al split already up to date')
+            return
+        git('commit', '-m', 'تقسيم شظية «ال» في فهرس الكتب بأول ٤ حروف')
+        push = git('push', 'origin', 'HEAD:main', check=False)
+        if push.returncode == 0:
+            sizes = sorted((os.path.getsize(p) for p in written), reverse=True)
+            print('books al shard split and pushed: %d files, largest %d bytes'
+                  % (len(written), sizes[0] if sizes else 0))
+            return
+        print('books al split push rejected, retrying on latest main:',
+              (push.stderr or '')[:300])
+        git('fetch', '--depth=1', 'origin', 'main')
+        git('reset', '--hard', 'FETCH_HEAD')
+    raise SystemExit('could not land books al shard split after 3 attempts')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--meta', required=True)
@@ -382,6 +449,7 @@ def main():
         build(args.meta, args.out)
         if not args.skip_books_work:
             rebuild_books_work()
+            split_books_al()
 
 
 if __name__ == '__main__':
