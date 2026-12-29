@@ -1,0 +1,122 @@
+name: إلحاق كتب جديدة بالفهرست
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/append-books.yml'
+      - '.github/scripts/alfihrist_append.py'
+      - '.github/scripts/batches/hindawi-2026-12-29.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: append-books
+  cancel-in-progress: false
+
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            data/books/*.json
+            data/books/*.json.gz
+            data/books/meta/**
+            data/books/idmap/**
+            data/books/work/**
+            data/books/ix/**
+            .github/**
+
+      - name: Append batch to book shards and commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          BATCH=.github/scripts/batches/hindawi-2026-12-29.json
+          if [ ! -f "$BATCH" ]; then
+            echo "batch already applied (file absent); nothing to do"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          cp .github/scripts/alfihrist_append.py /tmp/alfihrist_append.py
+          cp "$BATCH" /tmp/batch.json
+
+          for attempt in 1 2 3; do
+            echo "=== attempt $attempt ==="
+            BEFORE=$(python3 -c "import json;print(json.load(open('data/books/manifest.json'))['count'])")
+            N=$(python3 -c "import json;print(len(json.load(open('/tmp/batch.json'))))")
+            echo "manifest count before=$BEFORE batch=$N"
+
+            # مفاتيح ix الجديدة فعلًا (غير الموجودة في الريبو) تُعلن للسكربت
+            NEWKEYS=$(python3 - <<'PY'
+          import importlib.util, json, os
+          spec = importlib.util.spec_from_file_location('app', '/tmp/alfihrist_append.py')
+          m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+          batch = [m.to_row(r) for r in json.load(open('/tmp/batch.json', encoding='utf-8'))]
+          split = json.load(open('data/books/ix/manifest.json', encoding='utf-8')).get('split') or []
+          keys = set()
+          for row in batch:
+              for tok in m.record_postings(row):
+                  keys.add(m.key_for(tok, split))
+          new = [k for k in sorted(keys)
+                 if not (os.path.exists(f"data/books/ix/{m.shard_file(k)}.json")
+                         or os.path.exists(f"data/books/ix/{m.shard_file(k)}.json.gz"))]
+          print(','.join(new))
+          PY
+            )
+            echo "new ix keys: ${NEWKEYS:-none}"
+            python3 /tmp/alfihrist_append.py --batch /tmp/batch.json \
+              --data-dir data/books --new-ix-keys "$NEWKEYS" \
+              --report /tmp/append-report.json > /tmp/append-stdout.json
+            python3 - <<PY
+          import json
+          before, n = $BEFORE, $N
+          after = json.load(open('data/books/manifest.json'))['count']
+          rep = json.load(open('/tmp/append-report.json'))
+          assert rep['added'] == n, rep['added']
+          assert after == before + n, (before, after, n)
+          print(f"verified manifest count {before} -> {after}, postings +{rep['added_postings']}, new ix shards {rep['new_ix_shards']}, changed files {len(rep['changed_files'])}")
+          PY
+
+            git fetch --depth=1 origin main
+            LATEST=$(git rev-parse FETCH_HEAD)
+            if [ "$LATEST" != "$(git rev-parse HEAD)" ]; then
+              echo "branch advanced during append; resetting to latest and retrying"
+              git reset --hard "$LATEST"
+              if [ ! -f "$BATCH" ]; then
+                echo "batch file gone on latest main (already applied elsewhere); stopping"
+                exit 0
+              fi
+              continue
+            fi
+
+            rm "$BATCH"
+            git add -A -- data/books/meta data/books/idmap data/books/work data/books/ix \
+              data/books/manifest.json data/books/manifest.json.gz \
+              data/books/idmap.json data/books/idmap.json.gz "$BATCH"
+            if git diff --cached --quiet; then
+              echo "nothing changed; not committing"
+              exit 0
+            fi
+            git commit -m "إلحاق حصاد هنداوي 2026-12-29 بالكتب ($N سجلًا، بدون مقارنة)"
+            if PUSH_OUT=$(git push origin HEAD:main 2>&1); then
+              echo "$PUSH_OUT"
+              echo "pushed append commit $(git rev-parse HEAD)"
+              exit 0
+            fi
+            echo "$PUSH_OUT"
+            if printf '%s' "$PUSH_OUT" | grep -qiE '403|permission|protected branch'; then
+              echo "push refused for permission/protection reasons; not retrying" >&2
+              exit 1
+            fi
+            git reset --hard "$LATEST"
+          done
+          echo "could not land the append after 3 attempts" >&2
+          exit 1
